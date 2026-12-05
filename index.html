@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f47b20">
+<title>ORNY Cocktails | Freshness in Every Sip</title>
+<meta name="description" content="Fresh, fruity cocktails by ORNY. Order your favourite drink on WhatsApp.">
+<style>
+:root{--orange:#f47b20;--orange2:#ff9a3d;--cream:#fffaf4;--ink:#27211d;--muted:#786e66;--line:#f1dfce}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:rgba(255,250,244,.94);backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:30px;font-weight:900;letter-spacing:3px;color:var(--orange)}.logo small{display:block;font-size:9px;letter-spacing:4px;color:var(--muted);text-align:center;margin-top:2px}
+.links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}.links a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:white;padding:13px 20px;border-radius:999px;font-weight:800;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:#d9630d;transform:translateY(-2px)}.btn.outline{background:white;color:var(--orange);border:1px solid var(--orange)}
+.lang{border:1px solid var(--line);background:white;padding:9px 13px;border-radius:30px;font-weight:800;cursor:pointer}
+.hero{padding:74px 0 62px;overflow:hidden;background:radial-gradient(circle at 82% 35%,#ffe0c0 0,transparent 31%),linear-gradient(135deg,#fffaf4,#fff1e3)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:38px}
+.eyebrow{color:var(--orange);font-size:12px;letter-spacing:3px;font-weight:900;text-transform:uppercase}
+h1{font-size:clamp(46px,7vw,82px);line-height:.98;margin:17px 0;letter-spacing:-3px}
+h1 span{color:var(--orange)}.lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:500px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-art{min-height:360px;display:grid;place-items:center;position:relative}
+.big-cup{width:230px;height:290px;background:linear-gradient(120deg,#fff 0%,#fff 50%,#ffe9d4 51%,#fff5e9 100%);border:5px solid white;border-radius:28px 28px 58px 58px;box-shadow:0 28px 60px #bd713544;transform:rotate(7deg);position:relative;display:grid;place-items:center}
+.big-cup:before{content:"";position:absolute;top:-16px;left:-9px;width:238px;height:28px;background:#fff;border-radius:10px;box-shadow:0 5px 10px #0001}
+.big-cup:after{content:"ORNY";font-size:42px;font-weight:1000;letter-spacing:5px;color:var(--orange)}
+.straw{position:absolute;width:12px;height:150px;background:linear-gradient(90deg,#ff9a3d,#f47b20);top:-128px;left:135px;transform:rotate(8deg);border-radius:10px}
+.fruit{position:absolute;font-size:66px;filter:drop-shadow(0 8px 8px #9a541533)}.fruit.one{top:8px;left:5%}.fruit.two{bottom:10px;right:4%;font-size:58px}.fruit.three{top:35px;right:7%;font-size:42px}
+.section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.section-head h2{font-size:clamp(30px,4vw,44px);margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.drink{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 8px 24px #7e4c1010;transition:.2s}
+.drink:hover{transform:translateY(-5px);box-shadow:0 15px 30px #7e4c101a}
+.drink-emoji{height:115px;border-radius:16px;background:linear-gradient(135deg,#fff0df,#fff9f2);display:grid;place-items:center;font-size:62px}
+.drink h3{margin:18px 0 7px;font-size:19px}.drink p{margin:0;color:var(--muted);font-size:14px;line-height:1.5;min-height:42px}
+.drink .order{display:inline-block;margin-top:16px;color:var(--orange);font-size:13px;font-weight:900}
+.about{background:#fff1e3}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-card{background:white;border-radius:26px;padding:34px;border:1px solid var(--line)}
+.about-card .stamp{font-size:72px}.about h2{font-size:40px;margin:10px 0}.about p{line-height:1.8;color:var(--muted)}
+.contact{text-align:center}.contact-panel{background:var(--ink);color:white;border-radius:28px;padding:48px 24px}.contact-panel p{color:#e5d7cc;line-height:1.7}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+[dir="rtl"]{font-family:Arial,Tahoma,sans-serif}[dir="rtl"] .hero-grid,[dir="rtl"] .about-grid{direction:rtl}
+@media(max-width:760px){.links{display:none}.hero{padding:48px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:290px}.big-cup{transform:scale(.85) rotate(7deg)}.menu-grid{grid-template-columns:repeat(2,1fr)}.section{padding:55px 0}}
+@media(max-width:480px){.menu-grid{grid-template-columns:1fr}.drink-emoji{height:95px}.nav{height:68px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">ORNY<small>COCKTAILS</small></a>
+<nav class="links"><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a><a href="#menu" data-en="Menu" data-ar="القائمة">Menu</a><a href="#about" data-en="About" data-ar="من نحن">About</a><a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a></nav>
+<div style="display:flex;gap:9px;align-items:center"><button class="lang" id="langBtn" type="button">عربي</button><a class="btn" href="https://wa.me/96170499487" data-en="Order Now" data-ar="اطلب الآن">Order Now</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div>
+<div class="eyebrow" data-en="Fresh • Fruity • Made for you" data-ar="طازج • فواكه • محضّر خصيصاً لك">Fresh • Fruity • Made for you</div>
+<h1 data-en="Freshness in <span>Every Sip.</span>" data-ar="الانتعاش في <span>كل رشفة.</span>">Freshness in <span>Every Sip.</span></h1>
+<p class="lead" data-en="Discover your next favourite cocktail. Fresh flavours, colourful moments, and a little happiness in every cup." data-ar="اكتشف الكوكتيل المفضّل الجديد لديك. نكهات طازجة، ألوان مبهجة، وقليل من السعادة في كل كوب.">Discover your next favourite cocktail. Fresh flavours, colourful moments, and a little happiness in every cup.</p>
+<div class="actions"><a class="btn" href="https://wa.me/96170499487" data-en="Order on WhatsApp" data-ar="اطلب عبر واتساب">Order on WhatsApp</a><a class="btn outline" href="#menu" data-en="Explore Menu" data-ar="تصفّح القائمة">Explore Menu</a></div>
+</div>
+<div class="hero-art" aria-label="ORNY cocktail illustration"><span class="fruit one">🍊</span><span class="fruit two">🍓</span><span class="fruit three">🍃</span><div class="big-cup"><div class="straw"></div></div></div>
+</div></section>
+<section class="section" id="menu"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-en="A little taste of happiness" data-ar="نكهة صغيرة من السعادة">A little taste of happiness</div><h2 data-en="Our Menu" data-ar="قائمتنا">Our Menu</h2><p data-en="A first look at the ORNY collection. Menu details and prices can be updated before launch." data-ar="نظرة أولى على مجموعة ORNY. يمكننا تحديث تفاصيل القائمة والأسعار قبل الإطلاق.">A first look at the ORNY collection. Menu details and prices can be updated before launch.</p></div>
+<div class="menu-grid" id="menuGrid"></div>
+</div></section>
+<section class="section about" id="about"><div class="wrap about-grid">
+<div><div class="eyebrow" data-en="The ORNY feeling" data-ar="إحساس ORNY">The ORNY feeling</div><h2 data-en="Made fresh. Served happy." data-ar="طازج دائماً. ويُقدّم بسعادة.">Made fresh. Served happy.</h2><p data-en="ORNY is all about fresh fruit flavours, feel-good combinations, and drinks that brighten your day. We can't wait to serve you." data-ar="ORNY يهتم بنكهات الفواكه الطازجة والخلطات اللذيذة والمشروبات التي تضيف البهجة إلى يومك. نتطلع لخدمتكم.">ORNY is all about fresh fruit flavours, feel-good combinations, and drinks that brighten your day. We can't wait to serve you.</p></div>
+<div class="about-card"><div class="stamp">🍓 🍊 🥭</div><h3>ORNY Cocktails</h3><p data-en="Freshness in Every Sip." data-ar="الانتعاش في كل رشفة.">Freshness in Every Sip.</p></div>
+</div></section>
+<section class="section contact" id="contact"><div class="wrap contact-panel"><div class="eyebrow" style="color:#ffb36e" data-en="Ready for something fresh?" data-ar="جاهز لشيء منعش؟">Ready for something fresh?</div><h2 data-en="Let's make your day fruity." data-ar="خلّي يومك مليان انتعاش.">Let's make your day fruity.</h2><p data-en="Message us on WhatsApp to ask about the menu and place your order." data-ar="راسلنا عبر واتساب للاستفسار عن القائمة وتقديم طلبك.">Message us on WhatsApp to ask about the menu and place your order.</p><a class="btn" style="background:#fff;color:#d9630d" href="https://wa.me/96170499487" data-en="Chat on WhatsApp" data-ar="تواصل عبر واتساب">Chat on WhatsApp</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> ORNY Cocktails</span><span data-en="Freshness in Every Sip." data-ar="الانتعاش في كل رشفة.">Freshness in Every Sip.</span></div></footer>
+<script>
+const drinks=[
+["Strawberry Banana","فراولة وموز","🍓","A sweet and creamy fruit favourite.","مزيج فواكه حلو وكريمي."],
+["Mango Passion","مانغا وباشن","🥭","A tropical mango-inspired blend.","خلطة مانغا بطابع استوائي."],
+["Tropical Mix","كوكتيل استوائي","🍍","A sunny mix of tropical fruit flavours.","مزيج منعش من نكهات الفواكه الاستوائية."],
+["Strawberry Dream","حلم الفراولة","🍓","A bright strawberry fruit blend.","خلطة فراولة غنية بالنكهة."],
+["Banana Milk","موز بالحليب","🍌","A smooth and creamy classic.","مشروب كلاسيكي ناعم وكريمي."],
+["Avocado Special","أفوكادو سبيشال","🥑","A rich and satisfying avocado blend.","خلطة أفوكادو غنية ومشبعة."],
+["Mango Milk","مانغا بالحليب","🥭","Creamy mango flavour in every sip.","نكهة مانغا كريمية في كل رشفة."],
+["Oreo Cocktail","أوريو كوكتيل","🍪","A dessert-style creamy treat.","مشروب كريمي بطابع الحلوى."],
+["Lotus Cocktail","لوتس كوكتيل","🍯","A smooth biscuit-inspired treat.","خلطة ناعمة بنكهة البسكويت."],
+["Pineapple Fresh","أناناس فريش","🍍","A refreshing pineapple favourite.","أناناس منعش ولذيذ."],
+["Watermelon Fresh","بطيخ فريش","🍉","A light and refreshing fruit drink.","مشروب فواكه خفيف ومنعش."],
+["Kiwi Mix","كيوي ميكس","🥝","A lively fruit blend with kiwi.","خلطة فواكه مميزة مع الكيوي."],
+["Peach Delight","خوخ ديلايت","🍑","A delicate peach-flavoured drink.","مشروب بنكهة الخوخ اللطيفة."],
+["Blueberry Mix","بلو بيري ميكس","🫐","A colourful berry-inspired blend.","خلطة ملوّنة بطابع التوت."],
+["ORNY Special","أورني سبيشال","🍹","Our signature cocktail — details coming soon.","كوكتيلنا الخاص — التفاصيل قريباً."]
+];
+const grid=document.getElementById('menuGrid');
+function renderMenu(lang){grid.innerHTML=drinks.map(d=>`<article class="drink"><div class="drink-emoji">${d[2]}</div><h3>${lang==='ar'?d[1]:d[0]}</h3><p>${lang==='ar'?d[4]:d[3]}</p><a class="order" href="https://wa.me/96170499487?text=${encodeURIComponent(lang==='ar'?'مرحباً، أريد الاستفسار عن '+d[1]:'Hi, I would like to ask about '+d[0])}">${lang==='ar'?'اطلب عبر واتساب ←':'Ask / Order on WhatsApp →'}</a></article>`).join('')}
+let lang='en';renderMenu(lang);document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('langBtn').addEventListener('click',()=>{lang=lang==='en'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=el.dataset[lang]);document.getElementById('langBtn').textContent=lang==='en'?'عربي':'English';renderMenu(lang)});
+</script>
+</body></html>
